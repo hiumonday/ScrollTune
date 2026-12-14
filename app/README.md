@@ -41,6 +41,6 @@ The test suite uses synthetic CoreGraphics events and an AppKit menu. To check r
 
 ## Build the drag-and-drop disk image
 
-Run `./scripts/package-dmg.sh` from the app directory after building ScrollTune.app. The script uses Python 3 to set up dmgbuild in an isolated virtual environment inside .build, draws 1× and 2× artwork with Swift, and produces a versioned DMG in dist. The app inside retains the original signature. The disk image contains a preview build until Developer ID signing and notarization are complete. Published disk images and checksums are available on [GitHub Releases](https://github.com/hiumonday/ScrollTune-Releases/releases).
+Run `./scripts/package-dmg.sh` from the app directory after building ScrollTune.app. The script uses Python 3 to set up dmgbuild in an isolated virtual environment inside .build, draws 1× and 2× artwork with Swift, and produces a versioned DMG in dist. The app inside retains the original signature. The disk image contains a preview build until Developer ID signing and notarization are complete. Published disk images and checksums are available on [GitHub Releases](https://github.com/hiumonday/ScrollTune/releases).
 
 Edit `scripts/dmg/Artwork.swift` to change the mascot, colors, arrow and wording. The 680 × 440 Finder window and live icon positions are configured in `scripts/dmg/settings.py`. The generated `.build/installer/preview.png` is an approximation. Finder draws its own labels and icons.
