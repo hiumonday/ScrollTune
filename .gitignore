@@ -1,0 +1,19 @@
+.build/
+.swiftpm/
+.DS_Store
+dist/
+
+# The website is maintained locally outside this public source tree.
+/landing-page/
+
+# Developer and release files
+.env
+.env.*
+*.p12
+*.p8
+*.key
+*.mobileprovision
+*.provisionprofile
+*.dmg
+*.xcuserstate
+xcuserdata/
